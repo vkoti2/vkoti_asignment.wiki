@@ -12,7 +12,7 @@ Steps to follow: 
 
 2. It directs to the main webpage of Webflow
 
-3. Create an account by sign up if you do not have any account or if you already registered, click on the login option. 
+3. Create an account by signing up if you do not have an account or if you have already registered, click on the login option. 
 
 4. Once you sign up, it takes you to the few initial steps of inquiring about your profile.
 
